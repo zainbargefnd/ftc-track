@@ -32,11 +32,11 @@
     "oprRank": 141
   },
   "26121": {
-    "total": 94,
-    "totalWhere": "San Jose QT #1 - Quals match 17",
-    "auto": 40,
-    "autoWhere": "Folsom QT #1 - Quals match 1",
-    "opr": 35.7,
-    "oprRank": 3882
+    "total": 0,
+    "totalWhere": "",
+    "auto": 0,
+    "autoWhere": "",
+    "opr": null,
+    "oprRank": null
   }
 }
